@@ -1,0 +1,576 @@
+{
+  "kombucha--classic-kombucha": {
+    "title": "File:Kombucha-Black-Fruit-Tea.jpg",
+    "creator": "Simon A. Eugster",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kombucha-Black-Fruit-Tea.jpg",
+    "query": "kombucha tea"
+  },
+  "classics-hot-coffee--bullet-americano": {
+    "title": "File:Cup of black coffee.jpg",
+    "creator": "ସୁଭ ପା/Subhashish Panigrahi",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cup_of_black_coffee.jpg",
+    "query": "black coffee cup"
+  },
+  "classics-cold-coffee--hazelnut-mocha-cold-coffee": {
+    "title": "File:Dishing out Iced Mochas (6283076).jpg",
+    "creator": "Pvt. Joshua Shaw",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Dishing_out_Iced_Mochas_(6283076).jpg",
+    "query": "iced mocha coffee"
+  },
+  "protien-series--mango-muscle": {
+    "title": "File:Fresh-mango-smoothie 01.jpg",
+    "creator": "Vivekpat30",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fresh-mango-smoothie_01.jpg",
+    "query": "mango smoothie"
+  },
+  "protien-series--pb-power": {
+    "title": "File:Peanut butter and cocoa milkshake (KETO, LCHF, Low Carb, Gluten free, FIT) - 52773995487.jpg",
+    "creator": "Ewelina Podrez-Siama",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peanut_butter_and_cocoa_milkshake_(KETO,_LCHF,_Low_Carb,_Gluten_free,_FIT)_-_52773995487.jpg",
+    "query": "peanut butter milkshake"
+  },
+  "protien-series--banana-bulk": {
+    "title": "File:Banana smoothie with weetbix.jpeg",
+    "creator": "Maryjeanne.li",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Banana_smoothie_with_weetbix.jpeg",
+    "concept": "smoothie"
+  },
+  "kombucha--ginger-kombucha": {
+    "title": "File:Kombucha (2024-07-15) 01.jpg",
+    "creator": "Simon Mannweiler",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kombucha_(2024-07-15)_01.jpg",
+    "concept": "manual pick"
+  },
+  "kombucha--rose-kombucha": {
+    "title": "File:Kombucha, 1 Cup of Kevita Master Brew Kombucha, \"Tart Cherry\" Flavor.jpg",
+    "creator": "Bodhi Peace",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kombucha,_1_Cup_of_Kevita_Master_Brew_Kombucha,_%22Tart_Cherry%22_Flavor.jpg",
+    "concept": "kombucha"
+  },
+  "classics-hot-coffee--citrus-espresso": {
+    "title": "File:Espresso shot in a cappuccino cup.jpg",
+    "creator": "massage-techniques",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_shot_in_a_cappuccino_cup.jpg",
+    "concept": "espresso"
+  },
+  "classics-hot-coffee--cortado": {
+    "title": "File:Espresso shot.jpg",
+    "creator": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_shot.jpg",
+    "concept": "manual pick"
+  },
+  "classics-hot-coffee--espresso": {
+    "title": "File:Espresso cup.jpg",
+    "creator": "Balise42",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_cup.jpg",
+    "concept": "espresso"
+  },
+  "classics-hot-coffee--flat-white": {
+    "title": "File:Espresso coffee with milk on old book closeup.jpg",
+    "creator": "Shixart1985",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_coffee_with_milk_on_old_book_closeup.jpg",
+    "concept": "manual pick"
+  },
+  "classics-hot-coffee--machiato": {
+    "title": "File:Espresso Coffee 01.jpg",
+    "creator": "Jubair1985",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_Coffee_01.jpg",
+    "concept": "espresso"
+  },
+  "iced-black-brews--american-sunrise": {
+    "title": "File:A cup of ice fruits coffee.jpg",
+    "creator": "Suginami",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_cup_of_ice_fruits_coffee.jpg",
+    "concept": "iced-coffee"
+  },
+  "iced-black-brews--cig-espresso": {
+    "title": "File:A small cup of ice coffee from 85C Bakery Cafe 20151120.jpg",
+    "creator": "Solomon203",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_ice_coffee_from_85C_Bakery_Cafe_20151120.jpg",
+    "concept": "manual pick"
+  },
+  "iced-black-brews--coconut-cloud-espresso": {
+    "title": "File:Cafe gelado.JPG",
+    "creator": "Rosilda Oliveira",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cafe_gelado.JPG",
+    "concept": "iced-coffee"
+  },
+  "iced-black-brews--cold-brew": {
+    "title": "File:A cold coffee of Salem.jpg",
+    "creator": "Thamizhpparithi Maari",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_cold_coffee_of_Salem.jpg",
+    "concept": "iced-coffee"
+  },
+  "iced-black-brews--green-apple-espresso": {
+    "title": "File:Iced Tea.jpg",
+    "creator": "Markus Spiske",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iced_Tea.jpg",
+    "concept": "iced-tea"
+  },
+  "iced-black-brews--long-black": {
+    "title": "File:Coffee with ice (9639012705).jpg",
+    "creator": "LeonardKong",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_with_ice_(9639012705).jpg",
+    "concept": "manual pick"
+  },
+  "iced-black-brews--peach-sparkle-kick": {
+    "title": "File:A peach ice tea.jpg",
+    "creator": "Geoffreyrabbit",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_peach_ice_tea.jpg",
+    "concept": "iced-tea"
+  },
+  "iced-black-brews--ruby-affair": {
+    "title": "File:Fresh Tea (147187597).jpeg",
+    "creator": "Omar Burgos Dättwyler",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fresh_Tea_(147187597).jpeg",
+    "concept": "iced-tea"
+  },
+  "artisan-coffee--diet-coke-espresso": {
+    "title": "File:Cafés con hielo - Bilbao - Guggenheim.jpg",
+    "creator": "Mover el Bigote",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9s_con_hielo_-_Bilbao_-_Guggenheim.jpg",
+    "concept": "iced-coffee"
+  },
+  "artisan-coffee--french-press": {
+    "title": "File:Coffee press with coffee.jpg",
+    "creator": "Corn cheese",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_press_with_coffee.jpg",
+    "concept": "french-press"
+  },
+  "artisan-coffee--pour-over": {
+    "title": "File:French Press coffee making 05.jpg",
+    "creator": "Infrogmation",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:French_Press_coffee_making_05.jpg",
+    "concept": "french-press"
+  },
+  "artisan-coffee--tonic-espresso": {
+    "title": "File:Cafés con hielo 2- Bilbao - Guggenheim.jpg",
+    "creator": "Mover el Bigote",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9s_con_hielo_2-_Bilbao_-_Guggenheim.jpg",
+    "concept": "iced-coffee"
+  },
+  "frappe--java-chip-frappeccino": {
+    "title": "File:Black & White Milkshake at Juniors.jpg",
+    "creator": "nayrb7 from san francisco, usa",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_%26_White_Milkshake_at_Juniors.jpg",
+    "concept": "manual pick"
+  },
+  "frappe--marble-frappuccino": {
+    "title": "File:Chocolate Malt - Joyland, Birmingham, AL.jpg",
+    "creator": "Paul Lowry",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chocolate_Malt_-_Joyland,_Birmingham,_AL.jpg",
+    "concept": "manual pick"
+  },
+  "frappe--oreo-cookie-frappuccino": {
+    "title": "File:Cookies and Cream Shake.jpg",
+    "creator": "TheSpoonShadow",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cookies_and_Cream_Shake.jpg",
+    "concept": "milkshake"
+  },
+  "frappe--santa-claus": {
+    "title": "File:Batido en cadena de restaurantes Johnny Rockets (Los Angeles, California).jpg",
+    "creator": "Jesusbella",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Batido_en_cadena_de_restaurantes_Johnny_Rockets_(Los_Angeles,_California).jpg",
+    "concept": "manual pick"
+  },
+  "tea--hot-honey-lime-tea": {
+    "title": "File:Basic Lemon Tea (1).jpg",
+    "creator": "TAPAS KUMAR HALDER",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Basic_Lemon_Tea_(1).jpg",
+    "concept": "tea"
+  },
+  "chai-latte--chai-hazelnut-latte": {
+    "title": "File:A cup of chai.JPG",
+    "creator": "Original uploader was Pratheepps at en.wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:A_cup_of_chai.JPG",
+    "concept": "chai"
+  },
+  "chai-latte--chai-latte-premium": {
+    "title": "File:Homemade Chai Latte with Almond milk - Moksha 2025-08-01.jpg",
+    "creator": "Andy Li",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Homemade_Chai_Latte_with_Almond_milk_-_Moksha_2025-08-01.jpg",
+    "concept": "chai"
+  },
+  "chai-latte--chai-rose-latte": {
+    "title": "File:Masala Chai.JPG",
+    "creator": "Miansari66",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Masala_Chai.JPG",
+    "concept": "chai"
+  },
+  "chai-latte--chai-vanilla-latte": {
+    "title": "File:Chai Latte - T @ The Dials 2024-02-26.jpg",
+    "creator": "Andy Li",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chai_Latte_-_T_@_The_Dials_2024-02-26.jpg",
+    "concept": "chai"
+  },
+  "hot-chocolates--belgium-dark-melody": {
+    "title": "File:A cup of almost finished hot chocolate with marshmallows..jpg",
+    "creator": "ᐃᓄᒃᑎᑐᑦ",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_cup_of_almost_finished_hot_chocolate_with_marshmallows..jpg",
+    "concept": "hot-chocolate"
+  },
+  "hot-chocolates--belgium-meets-glazed": {
+    "title": "File:7446 - Zürich - Café Schober - Hot Chocolate.JPG",
+    "creator": "Andrew Bossi",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:7446_-_Z%C3%BCrich_-_Caf%C3%A9_Schober_-_Hot_Chocolate.JPG",
+    "concept": "hot-chocolate"
+  },
+  "hot-chocolates--cinnamon-twist": {
+    "title": "File:Hot Chocolate with Cinnamon (40792838441).jpg",
+    "creator": "Theo Crazzolara",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hot_Chocolate_with_Cinnamon_(40792838441).jpg",
+    "concept": "hot-chocolate"
+  },
+  "hot-chocolates--cranberry-mocha-medley": {
+    "title": "File:Hot chocolate (Unsplash).jpg",
+    "creator": "Alisa Anton alisaanton",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hot_chocolate_(Unsplash).jpg",
+    "concept": "hot-chocolate"
+  },
+  "hot-chocolates--dark-meets-glazed": {
+    "title": "File:Hot-chocolate-1906521 1920.jpg",
+    "creator": "JillWellington",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hot-chocolate-1906521_1920.jpg",
+    "concept": "hot-chocolate"
+  },
+  "hot-chocolates--deep-dark-fantasy": {
+    "title": "File:Cup of Hot Chocolate.jpg",
+    "creator": "MochaMilk",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cup_of_Hot_Chocolate.jpg",
+    "concept": "manual pick"
+  },
+  "hot-chocolates--gingerbread-delight": {
+    "title": "File:Hot chocolate (1).jpg",
+    "creator": "Jo Anslow from Cambridge",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hot_chocolate_(1).jpg",
+    "concept": "hot-chocolate"
+  },
+  "hot-chocolates--xtra-dark-sliky-hot-chocolate": {
+    "title": "File:Hot chocolate (7440246976).jpg",
+    "creator": "Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hot_chocolate_(7440246976).jpg",
+    "concept": "hot-chocolate"
+  },
+  "thick-shakes--apple-butterscotch": {
+    "title": "File:Fruit Icecream Shake at Kochi, Kerala - September 2026.jpg",
+    "creator": "Dev Jadiya",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fruit_Icecream_Shake_at_Kochi,_Kerala_-_September_2026.jpg",
+    "concept": "manual pick"
+  },
+  "thick-shakes--oreo-dark-chocolate": {
+    "title": "File:Choclate milk shake.jpg",
+    "creator": "JAYASHREESATHIYAMOORTHY",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Choclate_milk_shake.jpg",
+    "concept": "manual pick"
+  },
+  "thick-shakes--strawberry-chocolate": {
+    "title": "File:Berry milkshake.jpg",
+    "creator": "Nonsequiturlass from Seattle, WA, USA",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Berry_milkshake.jpg",
+    "concept": "manual pick"
+  },
+  "thick-shakes--vanilla-rose": {
+    "title": "File:Fruit milkshake and Rose milkshake.jpg",
+    "creator": "Mythili Perumal",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fruit_milkshake_and_Rose_milkshake.jpg",
+    "concept": "manual pick"
+  },
+  "real-fruit-smoothies--avocado-honey-smoothie": {
+    "title": "File:Galaxy Smoothie Bowl (Unsplash).jpg",
+    "creator": "Brenda Godinez cravethebenefits",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Galaxy_Smoothie_Bowl_(Unsplash).jpg",
+    "concept": "smoothie"
+  },
+  "real-fruit-smoothies--blueberry-almond-smoothie": {
+    "title": "File:Acai Smoothie Bowls (Unsplash).jpg",
+    "creator": "Brenda Godinez cravethebenefits",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Acai_Smoothie_Bowls_(Unsplash).jpg",
+    "concept": "smoothie"
+  },
+  "real-fruit-smoothies--choco-banana-blast-smoothie": {
+    "title": "File:Chocolate Green Smoothie Bowl.jpg",
+    "creator": "Anna Powell",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chocolate_Green_Smoothie_Bowl.jpg",
+    "concept": "smoothie"
+  },
+  "real-fruit-smoothies--mango-smoothie": {
+    "title": "File:Mango Pineapple Smoothie Bowl.jpg",
+    "creator": "Eloquent Insan",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mango_Pineapple_Smoothie_Bowl.jpg",
+    "concept": "smoothie"
+  },
+  "real-fruit-smoothies--strawberry-silk-smoothie": {
+    "title": "File:Fresh fruit smoothie being poured into a glass.jpg",
+    "creator": "Shixart1985",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fresh_fruit_smoothie_being_poured_into_a_glass.jpg",
+    "concept": "manual pick"
+  },
+  "iced-tea--blueberry-ice-tea": {
+    "title": "File:Iced tea (Unsplash).jpg",
+    "creator": "Julia D'Alkmin jdalkmin",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iced_tea_(Unsplash).jpg",
+    "concept": "manual pick"
+  },
+  "ceremonial-matcha--hot-matcha": {
+    "title": "File:Secangkir Matcha.jpg",
+    "creator": "Ernawati22",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Secangkir_Matcha.jpg",
+    "concept": "manual pick"
+  },
+  "ceremonial-matcha--iced-matcha": {
+    "title": "File:Matchalatte.jpg",
+    "creator": "Madusastra",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Matchalatte.jpg",
+    "concept": "manual pick"
+  },
+  "ceremonial-matcha--iced-shaken-oat-milk-matcha": {
+    "title": "File:Matchacafemtl.jpg",
+    "creator": "Luciecarrie",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Matchacafemtl.jpg",
+    "concept": "manual pick"
+  },
+  "tcb-special--chicory-velvet": {
+    "title": "File:Hot Caffe Latte.jpg",
+    "creator": "Robijuniarta",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hot_Caffe_Latte.jpg",
+    "concept": "espresso"
+  },
+  "tcb-special--mumbai-meri-jaan": {
+    "title": "File:Australian iced coffee.jpg",
+    "creator": "MusikAnimal",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Australian_iced_coffee.jpg",
+    "concept": "manual pick"
+  },
+  "tcb-special--ocean-latte": {
+    "title": "File:Cappuccino freddo.jpg",
+    "creator": "Lajmmoore",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cappuccino_freddo.jpg",
+    "concept": "manual pick"
+  },
+  "tcb-special--purani-jeans": {
+    "title": "File:Chocolate Cold Coffee.jpg",
+    "creator": "NahidHossain",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chocolate_Cold_Coffee.jpg",
+    "concept": "manual pick"
+  },
+  "burgers--korean-delight-cheese-burger": {
+    "title": "File:Hamburgesa Hamburger with fries 20250728 161623 (2).jpg",
+    "creator": "Gerardolagunes",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamburgesa_Hamburger_with_fries_20250728_161623_(2).jpg",
+    "concept": "burger"
+  },
+  "burgers--paneer-korean-smash-burger": {
+    "title": "File:Hamburger on Brioche.jpg",
+    "creator": "Lucasfergui1024",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamburger_on_Brioche.jpg",
+    "concept": "manual pick"
+  },
+  "burgers--veg-cheese-loaded-burger": {
+    "title": "File:Hamburger v restauraci.jpg",
+    "creator": "V0lkanic",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamburger_v_restauraci.jpg",
+    "concept": "burger"
+  },
+  "fries--large-french-fries": {
+    "title": "File:C1 Espresso Cafe french fries.jpg",
+    "creator": "Orion Kahza",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:C1_Espresso_Cafe_french_fries.jpg",
+    "concept": "fries"
+  },
+  "fries--loaded-hash-browns": {
+    "title": "File:Avocado kimchi toast, tempeh bacon, and root vegetable hash browns.jpg",
+    "creator": "Tony Webster",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Avocado_kimchi_toast,_tempeh_bacon,_and_root_vegetable_hash_browns.jpg",
+    "concept": "hash-brown"
+  },
+  "garlic-bread--cheese-stuffed-garlic-bread": {
+    "title": "File:Cheese filled Garlic Bread.jpg",
+    "creator": "Mrudit161187",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheese_filled_Garlic_Bread.jpg",
+    "concept": "manual pick"
+  },
+  "garlic-bread--guacamole-with-toast": {
+    "title": "File:Colorful Avocado Toast with Onion, Tomato, and Lemon on Sourdough Bread.jpg",
+    "creator": "Srujanabotcha",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Colorful_Avocado_Toast_with_Onion,_Tomato,_and_Lemon_on_Sourdough_Bread.jpg",
+    "concept": "manual pick"
+  },
+  "garlic-bread--hummus-with-pita-bread": {
+    "title": "File:Falafel and Homemade Hummus - Lavash 2024-09-11.jpg",
+    "creator": "Andy Li",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Falafel_and_Homemade_Hummus_-_Lavash_2024-09-11.jpg",
+    "concept": "manual pick"
+  },
+  "protien-bowls--walnut-cranberry-bowl": {
+    "title": "File:Fruit and Honey French Oatmeal 2.jpg",
+    "creator": "Bajinra",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fruit_and_Honey_French_Oatmeal_2.jpg",
+    "concept": "manual pick"
+  },
+  "protien-bowls--yogurt-banana-n-seeds": {
+    "title": "File:BananaYogurt.jpg",
+    "creator": "Arthurfan828",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BananaYogurt.jpg",
+    "concept": "yogurt"
+  },
+  "protien-bowls--yogurt-cranberry-n-seeds": {
+    "title": "File:A crock of yogurt.jpg",
+    "creator": "Rafi Bin Tofa",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_crock_of_yogurt.jpg",
+    "concept": "manual pick"
+  },
+  "protien-bowls--yogurt-nuts-n-seeds": {
+    "title": "File:Exotic Yogurt (124838292).jpg",
+    "creator": "Dan Zen from Dundas, Canada",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Exotic_Yogurt_(124838292).jpg",
+    "concept": "manual pick"
+  },
+  "sandwich--jalapeno-mushroom-toast": {
+    "title": "File:Apilamiento tostas.jpg",
+    "creator": "Tamorlan",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apilamiento_tostas.jpg",
+    "concept": "manual pick"
+  },
+  "sandwich--pesto-paneer-toast": {
+    "title": "File:Garlic toast.jpg",
+    "creator": "Scudsvlad",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Garlic_toast.jpg",
+    "concept": "manual pick"
+  },
+  "sandwich--vert": {
+    "title": "File:Bombay cheese sandwich.jpg",
+    "creator": "Wind Hashira",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bombay_cheese_sandwich.jpg",
+    "concept": "manual pick"
+  },
+  "nachos--cheesy-loaded-nachos": {
+    "title": "File:Baked onion, chile, and hoop cheese nachos.jpg",
+    "creator": "Gloria Cabada-Leman",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baked_onion,_chile,_and_hoop_cheese_nachos.jpg",
+    "concept": "nachos"
+  },
+  "nachos--spicy-dhamaka-nachos": {
+    "title": "File:BowlOfNachos.jpg",
+    "creator": "Daf-de",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:BowlOfNachos.jpg",
+    "concept": "nachos"
+  },
+  "dessert--almond-n-walnut-chocolate-ooze": {
+    "title": "File:2019-12-18 14 46 54 A container of Yaya's Homemade Chocolate Cake from Zoës Kitchen in the Dulles section of Sterling, Loudoun County, Virginia.jpg",
+    "creator": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019-12-18_14_46_54_A_container_of_Yaya%27s_Homemade_Chocolate_Cake_from_Zo%C3%ABs_Kitchen_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+    "concept": "chocolate-cake"
+  },
+  "dessert--chocoholic-cookie": {
+    "title": "File:Chocolate Chip Cookie squashed Together.jpg",
+    "creator": "Brassluff",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chocolate_Chip_Cookie_squashed_Together.jpg",
+    "concept": "cookies"
+  },
+  "dessert--chocolate-ooze": {
+    "title": "File:2019-12-18 14 46 58 A serving of Yaya's Homemade Chocolate Cake from Zoës Kitchen in the Dulles section of Sterling, Loudoun County, Virginia.jpg",
+    "creator": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019-12-18_14_46_58_A_serving_of_Yaya%27s_Homemade_Chocolate_Cake_from_Zo%C3%ABs_Kitchen_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+    "concept": "chocolate-cake"
+  },
+  "dessert--walnut-banana-cake": {
+    "title": "File:Banana Bread from Rise and Shine Café, March 2010.jpg",
+    "creator": "vxla",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Banana_Bread_from_Rise_and_Shine_Caf%C3%A9,_March_2010.jpg",
+    "concept": "banana-bread"
+  },
+  "dessert--walnut-chocolate-ooze": {
+    "title": "File:00 Chocolate Cake.jpg",
+    "creator": "Ralph Daily",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:00_Chocolate_Cake.jpg",
+    "concept": "chocolate-cake"
+  },
+  "garlic-bread--quesadilla": {
+    "title": "File:Cheese quesadillas with guacamole and sour cream (31712732886).jpg",
+    "creator": "Ruth Hartnup from Vancouver, Canada",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheese_quesadillas_with_guacamole_and_sour_cream_(31712732886).jpg",
+    "concept": "manual pick"
+  }
+}
