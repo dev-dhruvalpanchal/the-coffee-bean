@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUp, Coffee, MapPin, Phone } from "lucide-react";
+import { ArrowUp, Coffee, Map, MapPin, Phone } from "lucide-react";
 import { useEffect, useState } from "react";
 import { cafe } from "@/data/cafe";
 
@@ -40,11 +40,11 @@ export function FloatingActions() {
           href={cafe.links.directions}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Get directions to The Coffee Bean"
-          className="flex h-12 items-center gap-2 rounded-full border border-burnt bg-burnt pl-4 pr-5 font-heading text-[0.62rem] font-bold uppercase tracking-[0.14em] text-charcoal shadow-[0_18px_36px_-14px_rgba(198,107,61,0.8)] transition-colors hover:border-ivory hover:bg-ivory"
+          aria-label="Open the map location of The Coffee Bean"
+          title="Map location"
+          className="flex h-11 w-11 items-center justify-center rounded-full border border-burnt bg-burnt text-charcoal shadow-[0_18px_36px_-14px_rgba(198,107,61,0.8)] transition-colors hover:border-ivory hover:bg-ivory"
         >
-          <MapPin size={17} aria-hidden="true" />
-          Directions
+          <Map size={17} aria-hidden="true" />
         </a>
         <a
           href={`tel:${cafe.phoneHref}`}

@@ -126,12 +126,6 @@ export function Signature() {
                         <span className="shrink-0 font-display text-[1.8rem] leading-none text-burnt-light sm:text-[2.1rem]">
                           {formatINR(item.price)}
                         </span>
-                        <span
-                          aria-hidden="true"
-                          className="flex h-9 w-9 shrink-0 items-center justify-center border border-concrete/40 text-ivory/50 transition-colors group-hover:border-burnt group-hover:text-burnt-light"
-                        >
-                          <ArrowUpRight size={15} />
-                        </span>
                       </div>
                     </li>
                   ))}

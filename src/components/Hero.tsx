@@ -243,12 +243,9 @@ export function Hero() {
 
       <a
         href="#about"
-        aria-label="Scroll to explore The Coffee Bean"
+        aria-label="Scroll down to the next section"
         className="absolute bottom-5 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-ivory/60 transition-colors hover:text-ivory sm:bottom-6"
       >
-        <span className="text-[0.58rem] font-semibold uppercase tracking-[0.3em]">
-          Scroll to explore
-        </span>
         <span className="relative h-9 w-px overflow-hidden bg-ivory/20" aria-hidden="true">
           <motion.span
             className="absolute left-0 top-0 h-1/2 w-px bg-burnt"
